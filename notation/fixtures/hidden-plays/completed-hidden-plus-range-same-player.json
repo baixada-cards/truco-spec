@@ -6,7 +6,7 @@
     "human_player": 0,
     "bot_player": 1
   },
-  "notation": "seed=83\nhero = {2c, 3s}\nhidden(round=0, player=hero) = Ah",
+  "notation": "seed=83\nhero = {2c}\nhidden(round=1, player=hero) = Ah",
   "expect_fragment": {
     "seed": 83,
     "hidden_ranges": {
@@ -20,10 +20,6 @@
                 {
                   "rank": "2",
                   "suit": "CLUBS"
-                },
-                {
-                  "rank": "3",
-                  "suit": "SPADES"
                 }
               ]
             }
@@ -33,7 +29,7 @@
     },
     "completed_hidden_plays": [
       {
-        "round_index": 0,
+        "round_index": 1,
         "player": 0,
         "weighted_cards": [
           {

@@ -2,7 +2,7 @@
   "$schema": "./schemas/spec-manifest.schema.json",
   "corpora": {
     "engine": {
-      "count": 67,
+      "count": 68,
       "fixtures": "engine/fixtures",
       "format": "engine-fixture/v1",
       "schema": "engine/schemas/fixture.schema.json"
@@ -32,9 +32,9 @@
       "sha256": "c3ffd886e12c4fae4abce8dcec50dd581c77b8c9e9188acd6ba3e804267e6838"
     },
     {
-      "bytes": 7136,
+      "bytes": 7179,
       "path": "engine/CONTRACT.md",
-      "sha256": "6b6ac5117254b1ec35e8c13f973e4d21d1484117b93902c255f2384fc695c2cf"
+      "sha256": "c43b246410e83e0a18dbe692bd969ab2a475a7f2a10ba8f52995b8d14a19e07b"
     },
     {
       "bytes": 7334,
@@ -72,9 +72,9 @@
       "sha256": "5c0d5cb3232bf258ae89719155251f649ad03d34942b4befcc44420b259f19d7"
     },
     {
-      "bytes": 891,
+      "bytes": 912,
       "path": "engine/aspects/invalid-states.md",
-      "sha256": "b6999ef03f1244a45fa695d3417edd2b6cc6cec7308ed06294c12ad4ed573091"
+      "sha256": "5a782ef06d2df0749361bd54af5fed2f4d5f4e4097a8a1b3de217399b1a275e5"
     },
     {
       "bytes": 1221,
@@ -225,6 +225,11 @@
       "bytes": 989,
       "path": "engine/fixtures/invalid-states/hand-continues-after-two-round-win.json",
       "sha256": "8e4610a2a0457d6f9cb909f86bf96128c697f5f0fc8d6b877a4869f90a7eb567"
+    },
+    {
+      "bytes": 1591,
+      "path": "engine/fixtures/invalid-states/hidden-play-in-completed-first-round.json",
+      "sha256": "9a0c38aecb800a75899724a689d52e604d6e5d6c0a745e2060be68506b4374cd"
     },
     {
       "bytes": 1306,
@@ -432,9 +437,9 @@
       "sha256": "5c28ac86bd32fbcda5b1e8d7aa0009775208fe489a8372cba041a8a4daf13b15"
     },
     {
-      "bytes": 18361,
+      "bytes": 18857,
       "path": "engine/schemas/fixture.schema.json",
-      "sha256": "1fcfe3e35f7c9a1268f5145bd9c82675e6275bc472b50e0492a5d0a2e7cdb407"
+      "sha256": "5a757129c977485e0e35919e2bfefe7bf4482ea41aab2c24b87201b80d7a7ac4"
     },
     {
       "bytes": 5935,
@@ -462,9 +467,9 @@
       "sha256": "d5e77a155137c2e41b184de6a0f4f967c2289ac0620f8ed57d2f9f201ec22659"
     },
     {
-      "bytes": 9051,
+      "bytes": 9236,
       "path": "exploration/CONTRACT.md",
-      "sha256": "94e79aafa96205b9e73a417f2edb1d786e749283a68ba4028d5e2d52805efd3d"
+      "sha256": "0380bc811cc4566c638b4bd3dbbd57c5231393e49297f209bd209ac8d8fa2d06"
     },
     {
       "bytes": 1823,
@@ -487,9 +492,9 @@
       "sha256": "b0331226c9e6a2ccd1d7f1c0434877baa62616d14e8900fd95ed838e6eec67a5"
     },
     {
-      "bytes": 607,
+      "bytes": 660,
       "path": "exploration/aspects/hidden-plays.md",
-      "sha256": "b201d30827454ef46342b260d16d63b65b48dea97e967773ce8aa6d78f13d91d"
+      "sha256": "b84b2342b98109feb2299b437443ac3e158067908f8fe15d72d6dcfb706d7adc"
     },
     {
       "bytes": 404,
@@ -512,9 +517,9 @@
       "sha256": "f04bff63cd412841a00f3f19147a13683bb8553dc1ceb17ac7a1276f17592a49"
     },
     {
-      "bytes": 1939,
+      "bytes": 2296,
       "path": "exploration/fixtures/errors/completed-hidden-play-collides-with-known-card.json",
-      "sha256": "4b585d49c4e598da7c3618f6d03b38ff2587f0a7e1391968d7f746e08240bee5"
+      "sha256": "a5b03b45f4b596775908a214abde43970438642489091a16eaa8f5ced140bfc1"
     },
     {
       "bytes": 580,
@@ -532,9 +537,9 @@
       "sha256": "4ffad4f13f16508867bc0b0568209618d61764909592413a864f925d2767bffd"
     },
     {
-      "bytes": 1946,
+      "bytes": 2303,
       "path": "exploration/fixtures/errors/no-completed-hidden-play-to-override.json",
-      "sha256": "011f513fe4a9935f13f98006070ebc1d297c5ef46e9a498f7b5b1d7aa8526b35"
+      "sha256": "69578317b685fb78ee3c8ffbb4852896500de3146b33a59f882ffb94b6bdc3df"
     },
     {
       "bytes": 1505,
@@ -557,14 +562,14 @@
       "sha256": "43f14430e72fc77c23c1d1acdd1050854df5247eb3afa9e07139278620843964"
     },
     {
-      "bytes": 2955,
+      "bytes": 3240,
       "path": "exploration/fixtures/hidden-plays/combine-completed-hidden-play-and-hand-range.json",
-      "sha256": "a4c9a36344f7802f5371d5307c63057a59e672afa81ed1cee4f2903e5d3e65a0"
+      "sha256": "47ae3b289a7ee6e78cfdc9b0d240b7f44869b17e17ed137bc8129f6b329c9cbd"
     },
     {
-      "bytes": 3011,
+      "bytes": 3396,
       "path": "exploration/fixtures/hidden-plays/combine-current-and-completed-hidden-plays.json",
-      "sha256": "0018068f0528eab5c8a29522109ddce94085ab90c194c7ccc2b5f45e64555c97"
+      "sha256": "4b56c8c6fbe2cb06a67443279bcc8be824cc82d58a75fd3a17d35ce4f11666ee"
     },
     {
       "bytes": 2849,
@@ -572,9 +577,9 @@
       "sha256": "1e4d839f6360431bb841a3e1c12c6071187834621f38ec875c4cb41f84358c82"
     },
     {
-      "bytes": 2422,
+      "bytes": 2819,
       "path": "exploration/fixtures/hidden-plays/exact-completed-round-face-down-play.json",
-      "sha256": "f85806e504ac3a7a80f40d29d37c281e114132dbe436a8a1e3de3e11ef9c56e6"
+      "sha256": "993c3c1562c7eb3dc2f2cf4991af53e96126e4632d35094ef083ab0b80efaa52"
     },
     {
       "bytes": 2500,
@@ -642,9 +647,9 @@
       "sha256": "0a913cc8543a077e0a767ea4af8807c8e1e7d4bb2295f4c3825ab73e8f239dc6"
     },
     {
-      "bytes": 2886,
+      "bytes": 3108,
       "path": "notation/CONTRACT.md",
-      "sha256": "ce15da61ff63586ff60ec0a80c3d148aed692530b0e932e8fb502e88c453fbae"
+      "sha256": "e4506aa3e9a8f2017859cc76b53fe6639da24dc282831887b548a01953e4ad94"
     },
     {
       "bytes": 2605,
@@ -669,7 +674,7 @@
     {
       "bytes": 550,
       "path": "notation/aspects/hidden-plays.md",
-      "sha256": "6eb4f474c3629c2f21070ad91116c1da166d07d92055827710b42bb2feaffe05"
+      "sha256": "cf8e6a435544685f68eb00ca583d719daec219f80686fa071638df4d963b142d"
     },
     {
       "bytes": 550,
@@ -714,7 +719,7 @@
     {
       "bytes": 472,
       "path": "notation/fixtures/errors/duplicate-completed-hidden-target.json",
-      "sha256": "1a4ae33c22c581e77a9d3897b4b76fd8dd29218c660b0948aabcc97fcc705856"
+      "sha256": "1d562268003a90d3e700bdc940ecb22a54e16d51db83caf992dab3e5bca7c39b"
     },
     {
       "bytes": 380,
@@ -752,19 +757,19 @@
       "sha256": "627927813b496c5cc23ed820fa9dcb3d9a334b77272d1fbc2e6d20e6612204f0"
     },
     {
-      "bytes": 1635,
+      "bytes": 1550,
       "path": "notation/fixtures/hidden-plays/commented-analysis-workflow.json",
-      "sha256": "950e2656cadf63b9da5515bb4ab46d69a038d75b65e63a63af9558ad7657a8b9"
+      "sha256": "2a20e502e906d2051944b4cfb544dab8cf2e689644d2c39ca1d23dbac5ab8005"
     },
     {
       "bytes": 590,
       "path": "notation/fixtures/hidden-plays/completed-hidden-play.json",
-      "sha256": "aa58c3cbb86e4a8564d67836533a6148405973c9681cb2587533813761114c80"
+      "sha256": "4df348192fc255dbe38aeab10bca29bb02373995e8fd7cb4fd7a7b822d320274"
     },
     {
-      "bytes": 1100,
+      "bytes": 993,
       "path": "notation/fixtures/hidden-plays/completed-hidden-plus-range-same-player.json",
-      "sha256": "6a2a4f7152df92c8d4d14b643cecd353b8e90e503e9002d6b3506b90e76399b0"
+      "sha256": "5fd40180d1cf1a09b153e73ed30e5a02b3fbceef77ea5c7c79229d7c88f3fbb9"
     },
     {
       "bytes": 539,
@@ -779,12 +784,12 @@
     {
       "bytes": 1046,
       "path": "notation/fixtures/hidden-plays/multi-target-hidden-script.json",
-      "sha256": "fe7885d3605632515c8c9c29d7aa5a0c13c62dcd304cef0000f718d5bf4e5b00"
+      "sha256": "88744e565024151a2c5942b628623f3a9a06cafda87299c71bb4a8c79eb6d73d"
     },
     {
       "bytes": 987,
       "path": "notation/fixtures/hidden-plays/multiple-completed-hidden-targets.json",
-      "sha256": "1ac81fe3706e4c1d90520dc7491286777f63a03f6cfcd6d8e8370afb803b5ca9"
+      "sha256": "d4b607e4d73f4a3a083ef6bdcea97807858a94f319030e5a88f06dd0e0c22c3f"
     },
     {
       "bytes": 539,
@@ -799,7 +804,7 @@
     {
       "bytes": 796,
       "path": "notation/fixtures/hidden-plays/weighted-completed-hidden-play.json",
-      "sha256": "9a7a54efa8462b1299c83b72f8c84065a38ca44666df7a6d8eeae4f3a6a9ff9e"
+      "sha256": "9caa611998da81a18ed18f552aa968a47a51c0c39af034fdae13554c5d75aa10"
     },
     {
       "bytes": 661,

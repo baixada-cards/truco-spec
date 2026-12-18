@@ -57,11 +57,11 @@ Current fixtures cover:
 - rank-class shorthands like `A*`
 - current hidden-play constraints like `hidden(opp) = manilha`
 - weighted hidden-play alternatives like `hidden(opp) = manilha@2 | As@1`
-- weighted completed hidden-play alternatives like `hidden(round=0, player=hero) = As@2 | 2c@1`
+- weighted completed hidden-play alternatives like `hidden(round=1, player=hero) = As@2 | 2c@1`
 - rank-set predicates like `opp = [rank in {A,2,3}, <=3]`
 - suit-set predicates like `hidden(opp) = suit in {SPADES, CLUBS}`
 - conjunctive predicates like `A* & suit in {SPADES, CLUBS}`
-- completed hidden-play constraints like `hidden(round=0, player=hero) = As`
+- completed hidden-play constraints like `hidden(round=1, player=hero) = As`
 - pre-deal statements like `deal(turnup=As, opp=[>=A, >=2, <=3])`
 - weighted pre-deal hand branches like `deal(turnup=As, opp={As, 2c}@1 | {4d, 5d}@2)`
 - seed statements like `seed=13`
@@ -70,6 +70,10 @@ Current fixtures cover:
 - mixed scripts like `seed=23` + current `hidden(...)` + completed `hidden(round=..., player=...)`
 - blank lines and `#` comments inside scripts
 - workflow scripts that combine both-player ranges, hidden plays, and pre-deal setup
+
+Completed-round references use zero-based indices. The parser compiles these
+references without a game state; exploration resolution checks whether the
+target exists and is a legal face-down play (second round or later).
 
 ## Error Model
 

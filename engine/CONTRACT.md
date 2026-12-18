@@ -172,7 +172,7 @@ Examples:
 
 - a hand continues even though a player has already won it
 - `next_player` conflicts with the round history
-- a hidden card appears in the first round
+- a hidden card appears in the first round, whether the round is current or completed
 - a player still holds too many or too few cards for the recorded history
 - a pending raise exists in a state where raises are forbidden
 - a pending `mão de onze` decision and a pending raise both exist at once

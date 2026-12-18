@@ -40,7 +40,7 @@ The current executable subset focuses on hidden remaining hands during an active
   },
   "completed_hidden_plays": [
     {
-      "round_index": 0,
+      "round_index": 1,
       "player": 0,
       "weighted_cards": [
         {
@@ -76,6 +76,7 @@ The current executable subset focuses on hidden remaining hands during an active
 - `hidden_ranges` overrides one or more players' hidden cards.
 - `hidden_plays` overrides the current round's face-down card for one or more players.
 - `completed_hidden_plays` overrides one or more already-completed face-down plays by `round_index` and `player`.
+- `round_index` is zero-based. A face-down play is legal only from round index 1 onward, including in imported completed history. The base state must obey this rule before exploration.
 - when `base_state.current_hand` is present, `hidden_ranges` applies to the remaining hand contents inside that active hand
 - when `base_state.current_hand` is present, `hidden_plays` applies only to the current round's face-down play
 - when `base_state.current_hand` is present, `completed_hidden_plays` applies only to completed rounds already present in that active hand
