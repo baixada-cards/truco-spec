@@ -6,10 +6,10 @@
     "human_player": 0,
     "bot_player": 1
   },
-  "notation": "hidden(round=0, player=hero) = As\nhidden(round=0, player=hero) = 2c",
+  "notation": "hidden(round=1, player=hero) = As\nhidden(round=1, player=hero) = 2c",
   "expect_error": {
     "code": "NOTATION_PARSE_ERROR",
-    "message_contains": "Conflicting notation assignment for completed_hidden_plays[round=0,player=0]",
+    "message_contains": "Conflicting notation assignment for completed_hidden_plays[round=1,player=0]",
     "line": 2,
     "column": 1
   }

@@ -17,14 +17,27 @@
           "turnup": { "rank": "A", "suit": "SPADES" },
           "hands": {
             "0": [
-              { "id": "p0c1", "rank": "6", "suit": "CLUBS" },
               { "id": "p0c2", "rank": "4", "suit": "HEARTS" }
             ],
-            "1": [
-              { "id": "p1c2", "rank": "4", "suit": "DIAMONDS" }
-            ]
+            "1": []
           },
           "completed_rounds": [
+            {
+              "leader": 0,
+              "winner": 0,
+              "plays": [
+                {
+                  "player": 0,
+                  "visibility": "up",
+                  "card": { "id": "p0c1", "rank": "6", "suit": "CLUBS" }
+                },
+                {
+                  "player": 1,
+                  "visibility": "up",
+                  "card": { "id": "p1c2", "rank": "4", "suit": "DIAMONDS" }
+                }
+              ]
+            },
             {
               "leader": 0,
               "winner": 1,
@@ -73,7 +86,7 @@
     },
     "completed_hidden_plays": [
       {
-        "round_index": 0,
+        "round_index": 1,
         "player": 0,
         "weighted_cards": [
           {
@@ -90,6 +103,7 @@
     "current_hand": {
       "state": {
         "completed_rounds": [
+          { "leader": 0, "winner": 0 },
           {
             "plays": [
               {

@@ -7,6 +7,12 @@ and releases follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- Align imported hand histories and exploration and notation examples with
+  the rule that the first round must be played face up. Cover a completed
+  first round containing a hidden play as an invalid initial state.
+
 ### Documentation
 
 - Exploration contract: added "Sampling Determinism", recording that the seeded

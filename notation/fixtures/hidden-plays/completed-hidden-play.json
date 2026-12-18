@@ -6,11 +6,11 @@
     "human_player": 0,
     "bot_player": 1
   },
-  "notation": "hidden(round=0, player=hero) = As",
+  "notation": "hidden(round=1, player=hero) = As",
   "expect_fragment": {
     "completed_hidden_plays": [
       {
-        "round_index": 0,
+        "round_index": 1,
         "player": 0,
         "weighted_cards": [
           {

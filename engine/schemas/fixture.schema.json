@@ -153,7 +153,7 @@
           "type": "array",
           "maxItems": 2,
           "items": {
-            "$ref": "#/$defs/completedRound"
+            "$ref": "#/$defs/privateCompletedRound"
           }
         },
         "current_round": {
@@ -405,6 +405,26 @@
         },
         "card": {
           "$ref": "#/$defs/privateCard"
+        }
+      }
+    },
+    "privateCompletedRound": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["leader", "winner"],
+      "properties": {
+        "leader": {
+          "type": "integer",
+          "enum": [0, 1]
+        },
+        "winner": {
+          "type": ["integer", "null"],
+          "enum": [0, 1, null]
+        },
+        "plays": {
+          "type": "array",
+          "maxItems": 2,
+          "items": { "$ref": "#/$defs/privatePlay" }
         }
       }
     },

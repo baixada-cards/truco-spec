@@ -6,7 +6,7 @@
     "human_player": 0,
     "bot_player": 1
   },
-  "notation": "seed=23\nhidden(opp) = manilha@2 | As@1\nhidden(round=0, player=hero) = 2c",
+  "notation": "seed=23\nhidden(opp) = manilha@2 | As@1\nhidden(round=1, player=hero) = 2c",
   "expect_fragment": {
     "seed": 23,
     "hidden_plays": {
@@ -32,7 +32,7 @@
     },
     "completed_hidden_plays": [
       {
-        "round_index": 0,
+        "round_index": 1,
         "player": 0,
         "weighted_cards": [
           {

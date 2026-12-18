@@ -173,3 +173,15 @@ def test_base_state_card_ids_are_unique_when_hand_present(fixture_path: Path):
             card_id = card["id"]
             assert card_id not in seen_card_ids
             seen_card_ids.add(card_id)
+
+
+@pytest.mark.parametrize("fixture_path", FIXTURE_PATHS, ids=lambda path: path.stem)
+def test_base_state_first_round_cannot_contain_face_down_cards(fixture_path: Path):
+    fixture = _load_json(fixture_path)
+    current_hand = fixture["spec"]["base_state"].get("current_hand")
+    if current_hand is None or fixture.get("expect_error") == "INVALID_INITIAL_STATE":
+        return
+
+    state = current_hand["state"]
+    first_round = (state["completed_rounds"] or [state["current_round"]])[0]
+    assert all(play["visibility"] == "up" for play in first_round.get("plays", []))

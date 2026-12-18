@@ -6,7 +6,7 @@
     "human_player": 0,
     "bot_player": 1
   },
-  "notation": "# analyst workflow\nseed=23\n\n# villain can have one of two hidden current plays\nhidden(opp) = manilha@2 | As@1\n\n# hero's first-round hidden card is also uncertain\nhidden(round=0, player=hero) = 2c\n\n# villain's remaining hand range\nopp = [>=A, <=3]",
+  "notation": "# analyst workflow\nseed=23\n\n# villain can have one of two hidden current plays\nhidden(opp) = manilha@2 | As@1\n\n# hero's second-round hidden card is also uncertain\nhidden(round=1, player=hero) = 2c\n\n# hero's remaining card range\nhero = [>=A]",
   "expect_fragment": {
     "seed": 23,
     "hidden_plays": {
@@ -32,7 +32,7 @@
     },
     "completed_hidden_plays": [
       {
-        "round_index": 0,
+        "round_index": 1,
         "player": 0,
         "weighted_cards": [
           {
@@ -48,7 +48,7 @@
       }
     ],
     "hidden_ranges": {
-      "1": {
+      "0": {
         "weighted_hands": [
           {
             "weight": 1,
@@ -57,9 +57,6 @@
               "slots": [
                 {
                   "strength_at_least": "A"
-                },
-                {
-                  "strength_at_most": "3"
                 }
               ]
             }

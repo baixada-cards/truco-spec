@@ -8,8 +8,8 @@ This aspect covers notation that compiles into:
 Current scope:
 
 - `hidden(opp) = manilha`
-- `hidden(round=0, player=hero) = As`
-- `hidden(round=0, player=hero) = As@2 | 2c@1`
+- `hidden(round=1, player=hero) = As`
+- `hidden(round=1, player=hero) = As@2 | 2c@1`
 - `hidden(opp) = manilha@2 | As@1`
 - `hidden(opp) = A* & suit in {SPADES, CLUBS}`
 - `hidden(opp) = suit in {SPADES, CLUBS}`
