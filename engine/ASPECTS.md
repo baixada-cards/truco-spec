@@ -63,6 +63,9 @@ These are the main rule areas that should eventually have dedicated coverage.
 ## Errors And Invalid Actions
 
 - invalid initial state rejection
+- player identifiers checked before normalization
+- no last raiser in a live hand at eleven
+- finished scores include the award and history stops at a decisive round
 - hand already decided but play continues
 - next player inconsistent with current round history
 - impossible card counts after recorded history

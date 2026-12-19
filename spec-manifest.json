@@ -2,7 +2,7 @@
   "$schema": "./schemas/spec-manifest.schema.json",
   "corpora": {
     "engine": {
-      "count": 68,
+      "count": 69,
       "fixtures": "engine/fixtures",
       "format": "engine-fixture/v1",
       "schema": "engine/schemas/fixture.schema.json"
@@ -27,14 +27,14 @@
       "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
     },
     {
-      "bytes": 1898,
+      "bytes": 2064,
       "path": "engine/ASPECTS.md",
-      "sha256": "c3ffd886e12c4fae4abce8dcec50dd581c77b8c9e9188acd6ba3e804267e6838"
+      "sha256": "c37c887a67b67788059ad0fb176dbe2b055326e27afae847fce9dccdf6f40daf"
     },
     {
-      "bytes": 7179,
+      "bytes": 7881,
       "path": "engine/CONTRACT.md",
-      "sha256": "c43b246410e83e0a18dbe692bd969ab2a475a7f2a10ba8f52995b8d14a19e07b"
+      "sha256": "537fcc13e07a8b4b4b2950ea5c0694daa8438b08ef21784729a1ef8c16aded5e"
     },
     {
       "bytes": 7334,
@@ -240,6 +240,11 @@
       "bytes": 1164,
       "path": "engine/fixtures/invalid-states/impossible-card-counts-after-history.json",
       "sha256": "675b15093fefb2493c30c3b249846b43cc3db02b567b81a638ee910d6357d4ac"
+    },
+    {
+      "bytes": 1262,
+      "path": "engine/fixtures/invalid-states/last-raiser-at-eleven.json",
+      "sha256": "7a39ab8a1ccdf58624d6836d7bbf9f41811748d68bf327d191afa0c82bb42ef3"
     },
     {
       "bytes": 1261,

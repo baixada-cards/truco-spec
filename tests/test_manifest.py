@@ -37,7 +37,7 @@ def test_manifest_covers_every_fixture_surface() -> None:
     manifest = build_manifest(ROOT)
     assert manifest["corpora"] == {
         "engine": {
-            "count": 68,
+            "count": 69,
             "fixtures": "engine/fixtures",
             "format": "engine-fixture/v1",
             "schema": "engine/schemas/fixture.schema.json",

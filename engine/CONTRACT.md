@@ -182,6 +182,18 @@ Examples:
 - `hand_value` is not a raise-ladder value
 - two physical cards share the same `id`
 
+Validate every supplied player identifier before normalizing redundant fields.
+In particular, a one-point hand cannot discard an out-of-range
+`last_raised_by` during normalization. A live hand at eleven cannot have
+a last raiser because raises are disabled from the deal.
+
+When a consumer restores a finished hand, the score includes the award.
+The winner must have at least the accepted hand value and the other player
+must have fewer than twelve points. A fold to a counteroffer can award
+more than the accepted value. A fold or concession can leave a partial
+round, but no play or round can follow a decisive round. Apply these
+checks to the recorded winners even when completed plays are omitted.
+
 ## Canonical Public State
 
 The normalized public state returned by an engine should use this shape:
