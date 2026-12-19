@@ -2,7 +2,7 @@
   "$schema": "./schemas/spec-manifest.schema.json",
   "corpora": {
     "engine": {
-      "count": 70,
+      "count": 74,
       "fixtures": "engine/fixtures",
       "format": "engine-fixture/v1",
       "schema": "engine/schemas/fixture.schema.json"
@@ -27,14 +27,14 @@
       "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
     },
     {
-      "bytes": 2179,
+      "bytes": 2302,
       "path": "engine/ASPECTS.md",
-      "sha256": "58cb04cc364384373a175b5ba9caf4063ba4fddac9a7894059c02136896e5615"
+      "sha256": "d312603a35cb3c63b12e17f7a121e26d44ca462151b220849be81f74f7a5155b"
     },
     {
-      "bytes": 8323,
+      "bytes": 9627,
       "path": "engine/CONTRACT.md",
-      "sha256": "4747e060638481f559119f8130941d3a4bc26e5cad8047470a05c03cf6735f9f"
+      "sha256": "50c3fe5e21c09a765c09ff4a2065b27e10ce19091c1d0bd904fb7d2991812316"
     },
     {
       "bytes": 7334,
@@ -147,9 +147,9 @@
       "sha256": "1a9e1d9742fb3474b5270fd6b8224dc195350b4576091f7a861a92f1365d6037"
     },
     {
-      "bytes": 1527,
+      "bytes": 1548,
       "path": "engine/fixtures/errors-and-invalid-actions/re-raise-at-12-is-illegal.json",
-      "sha256": "dbec452f2e8ff3c193fc323bc099677c3b87cb86c3bceea66d01531e937fd731"
+      "sha256": "a785edc252169290bbfa65ad4f903cd770d3051a9affbe57382779bad9625170"
     },
     {
       "bytes": 1721,
@@ -277,6 +277,21 @@
       "sha256": "c37280c03626c7412d48323784b6659aa07251309c8ddb66ca790bd1ef8655b7"
     },
     {
+      "bytes": 1389,
+      "path": "engine/fixtures/invalid-states/raise-after-own-lead.json",
+      "sha256": "a17f51178bc6ffec4966befff0cafe1cab998a408bc4bb7db05d5ce6507ffec9"
+    },
+    {
+      "bytes": 1367,
+      "path": "engine/fixtures/invalid-states/same-bidder-before-opening-card.json",
+      "sha256": "5198e2c3f0ec292b93204f0f484ffc52ce7a6b961e2078afe92d9b9cf018839f"
+    },
+    {
+      "bytes": 1285,
+      "path": "engine/fixtures/invalid-states/wrong-opening-last-raiser.json",
+      "sha256": "7195f86c30e03f14225597ec254e83081c4c92a61a54dd00708bf94cc3e045cf"
+    },
+    {
       "bytes": 1697,
       "path": "engine/fixtures/raises/accepted-raise-does-not-let-same-player-reraise-immediately.json",
       "sha256": "51536b5b300d9025d715944ae4c8cc366fb93e669ed6892a2ff278205fcf60f6"
@@ -289,7 +304,12 @@
     {
       "bytes": 1845,
       "path": "engine/fixtures/raises/no-raise-after-12.json",
-      "sha256": "bd1343439eb53d02855c394505e99712b7e118bd2a134efe336a9b4bfc0bb0f6"
+      "sha256": "e0bde42dbd5dfc2836da091f7eeabdfbfd60a7a3a21851b83c1af5aacaa9456b"
+    },
+    {
+      "bytes": 1588,
+      "path": "engine/fixtures/raises/opening-counteroffer.json",
+      "sha256": "93354300d1e326d6e56b34e0aa968770507b1987ba6b7a3b7e5c0b33c54f074d"
     },
     {
       "bytes": 1835,

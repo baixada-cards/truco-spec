@@ -49,6 +49,8 @@ These are the main rule areas that should eventually have dedicated coverage.
 - decline raise
 - re-raise ladder 3 to 6 to 9 to 12
 - illegal same-side consecutive raise
+- pending offers alternate from the current card turn
+- accepted last raiser before the opening card follows ladder parity
 - no raise above 12
 
 ## Score And Match Flow

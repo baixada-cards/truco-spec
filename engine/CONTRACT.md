@@ -96,7 +96,7 @@ Rules:
 
 - `raised_by` is the player who made the last unanswered raise
 - `to` is the proposed hand value
-- `previous_value` is the currently accepted hand value before the raise is accepted
+- `previous_value` is the preceding step on the ladder, awarded if the responder folds. During a sequence of counteroffers it can exceed `hand_value`, which changes only when bidding ends in acceptance. Making a counteroffer commits the responder to the preceding offer for scoring purposes.
 
 ### Pending Decision
 
@@ -182,6 +182,21 @@ Examples:
 - `hand_value` is not a raise-ladder value
 - two physical cards share the same `id`
 
+The [legal plays and raise rules](../rulesets/truco-2p-v1.md#legal-plays)
+apply to the entire recorded hand. The player due to play a card can
+open a raise. A counteroffer passes the response to the other player.
+Accepting restores the original card turn. A player cannot raise again
+until the opponent has raised. The first offer of a pending sequence
+therefore comes from the current card player, and each ladder step
+alternates the bidder. The responder is the other player.
+
+Before the opening card, only the first leader can initiate bidding.
+If the hand is already worth twelve at that point, the fourth bidder
+must have been the dealer. Once a card has been played, both seats
+have had an opportunity to initiate bidding, including the current
+card turn. Check the supplied bid history for at least one legal
+sequence, allowing omitted intermediate offers and acceptances.
+
 Validate every supplied player identifier before normalizing redundant fields.
 In particular, a one-point hand cannot discard an out-of-range
 `last_raised_by` during normalization. A live hand at eleven cannot have
@@ -194,7 +209,10 @@ between hands.
 
 When a consumer restores a finished hand, the score includes the award.
 The winner must have at least the accepted hand value and the other player
-must have fewer than twelve points. A fold to a counteroffer can award
+must have fewer than twelve points. There must be a starting score
+below twelve for each player and a legal ending that produces the
+recorded score, including the cap at twelve. A concession during
+ordinary play awards the opponent of the card player. A fold to a counteroffer can award
 more than the accepted value. A fold or concession can leave a partial
 round, but no play or round can follow a decisive round. Apply these
 checks to the recorded winners even when completed plays are omitted.

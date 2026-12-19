@@ -2,10 +2,10 @@
   "fixture_version": "engine-fixture/v1",
   "id": "errors-and-invalid-actions/re-raise-at-12-is-illegal",
   "ruleset": "truco-2p-v1",
-  "description": "A player cannot raise once the hand is already at 12.",
+  "description": "After seat 1 asks for twelve, seat 0 cannot counteroffer above the ladder.",
   "initial_state": {
     "dealer": 1,
-    "next_player": 1,
+    "next_player": 0,
     "score": {
       "0": 0,
       "1": 0
@@ -62,7 +62,7 @@
       ]
     },
     "pending_raise": {
-      "raised_by": 0,
+      "raised_by": 1,
       "to": 12,
       "previous_value": 9
     }
@@ -70,7 +70,7 @@
   "steps": [
     {
       "op": "assert_rejected_action",
-      "player": 1,
+      "player": 0,
       "action": {
         "type": "raise",
         "to": 12

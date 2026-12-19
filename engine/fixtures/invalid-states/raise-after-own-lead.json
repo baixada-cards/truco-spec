@@ -1,0 +1,71 @@
+{
+  "fixture_version": "engine-fixture/v1",
+  "id": "invalid-states/raise-after-own-lead",
+  "ruleset": "truco-2p-v1",
+  "description": "After seat 0 leads, only seat 1 can open the raise from nine to twelve.",
+  "initial_state": {
+    "dealer": 1,
+    "next_player": 1,
+    "score": {
+      "0": 0,
+      "1": 0
+    },
+    "hand_value": 9,
+    "turnup": {
+      "rank": "A",
+      "suit": "SPADES"
+    },
+    "hands": {
+      "0": [
+        {
+          "id": "p0c1",
+          "rank": "6",
+          "suit": "CLUBS"
+        },
+        {
+          "id": "p0c2",
+          "rank": "4",
+          "suit": "HEARTS"
+        }
+      ],
+      "1": [
+        {
+          "id": "p1c0",
+          "rank": "3",
+          "suit": "CLUBS"
+        },
+        {
+          "id": "p1c1",
+          "rank": "5",
+          "suit": "SPADES"
+        },
+        {
+          "id": "p1c2",
+          "rank": "4",
+          "suit": "DIAMONDS"
+        }
+      ]
+    },
+    "completed_rounds": [],
+    "current_round": {
+      "leader": 0,
+      "plays": [
+        {
+          "player": 0,
+          "visibility": "up",
+          "card": {
+            "id": "p0c0",
+            "rank": "7",
+            "suit": "DIAMONDS"
+          }
+        }
+      ]
+    },
+    "pending_raise": {
+      "raised_by": 0,
+      "to": 12,
+      "previous_value": 9
+    }
+  },
+  "expect_initial_state_error": "INVALID_INITIAL_STATE"
+}
