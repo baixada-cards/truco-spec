@@ -2,7 +2,7 @@
   "$schema": "./schemas/spec-manifest.schema.json",
   "corpora": {
     "engine": {
-      "count": 69,
+      "count": 70,
       "fixtures": "engine/fixtures",
       "format": "engine-fixture/v1",
       "schema": "engine/schemas/fixture.schema.json"
@@ -27,14 +27,14 @@
       "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
     },
     {
-      "bytes": 2064,
+      "bytes": 2179,
       "path": "engine/ASPECTS.md",
-      "sha256": "c37c887a67b67788059ad0fb176dbe2b055326e27afae847fce9dccdf6f40daf"
+      "sha256": "58cb04cc364384373a175b5ba9caf4063ba4fddac9a7894059c02136896e5615"
     },
     {
-      "bytes": 7881,
+      "bytes": 8323,
       "path": "engine/CONTRACT.md",
-      "sha256": "537fcc13e07a8b4b4b2950ea5c0694daa8438b08ef21784729a1ef8c16aded5e"
+      "sha256": "4747e060638481f559119f8130941d3a4bc26e5cad8047470a05c03cf6735f9f"
     },
     {
       "bytes": 7334,
@@ -210,6 +210,11 @@
       "bytes": 1024,
       "path": "engine/fixtures/invalid-states/broken-inter-round-leader-chain.json",
       "sha256": "119f3c5e45858ae8eeb373476cebcffc99f69104a30c356e654a57532f9f29d3"
+    },
+    {
+      "bytes": 1456,
+      "path": "engine/fixtures/invalid-states/conflicting-lead-face.json",
+      "sha256": "2039e0c6364b60f8f4f4b842cac7c039294ba3899abf144377fd1d21873572f1"
     },
     {
       "bytes": 1140,
