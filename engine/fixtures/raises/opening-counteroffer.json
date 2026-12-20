@@ -1,0 +1,86 @@
+{
+  "fixture_version": "engine-fixture/v1",
+  "id": "raises/opening-counteroffer",
+  "ruleset": "truco-2p-v1",
+  "description": "The responder can counteroffer six before the opening card. Declining awards three.",
+  "initial_state": {
+    "dealer": 1,
+    "next_player": 0,
+    "score": {
+      "0": 0,
+      "1": 0
+    },
+    "hand_value": 1,
+    "turnup": {
+      "rank": "A",
+      "suit": "SPADES"
+    },
+    "hands": {
+      "0": [
+        {
+          "id": "p0c0",
+          "rank": "7",
+          "suit": "DIAMONDS"
+        },
+        {
+          "id": "p0c1",
+          "rank": "6",
+          "suit": "CLUBS"
+        },
+        {
+          "id": "p0c2",
+          "rank": "4",
+          "suit": "HEARTS"
+        }
+      ],
+      "1": [
+        {
+          "id": "p1c0",
+          "rank": "7",
+          "suit": "CLUBS"
+        },
+        {
+          "id": "p1c1",
+          "rank": "5",
+          "suit": "SPADES"
+        },
+        {
+          "id": "p1c2",
+          "rank": "4",
+          "suit": "DIAMONDS"
+        }
+      ]
+    },
+    "completed_rounds": [],
+    "current_round": {
+      "leader": 0,
+      "plays": []
+    },
+    "last_raised_by": 1,
+    "pending_raise": {
+      "raised_by": 1,
+      "previous_value": 3,
+      "to": 6
+    },
+    "pending_decision": null
+  },
+  "steps": [
+    {
+      "op": "apply_action",
+      "player": 0,
+      "action": {
+        "type": "fold"
+      }
+    },
+    {
+      "op": "assert_export_round_trip",
+      "expect": {
+        "hand_winner": 1,
+        "score": {
+          "0": 0,
+          "1": 3
+        }
+      }
+    }
+  ]
+}

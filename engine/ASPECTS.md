@@ -49,6 +49,8 @@ These are the main rule areas that should eventually have dedicated coverage.
 - decline raise
 - re-raise ladder 3 to 6 to 9 to 12
 - illegal same-side consecutive raise
+- pending offers alternate from the current card turn
+- accepted last raiser before the opening card follows ladder parity
 - no raise above 12
 
 ## Score And Match Flow
@@ -63,6 +65,11 @@ These are the main rule areas that should eventually have dedicated coverage.
 ## Errors And Invalid Actions
 
 - invalid initial state rejection
+- score bounds and a single possible match winner between hands
+- retained lead agrees with the recorded card face
+- player identifiers checked before normalization
+- no last raiser in a live hand at eleven
+- finished scores include the award and history stops at a decisive round
 - hand already decided but play continues
 - next player inconsistent with current round history
 - impossible card counts after recorded history

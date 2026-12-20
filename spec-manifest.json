@@ -2,7 +2,7 @@
   "$schema": "./schemas/spec-manifest.schema.json",
   "corpora": {
     "engine": {
-      "count": 68,
+      "count": 74,
       "fixtures": "engine/fixtures",
       "format": "engine-fixture/v1",
       "schema": "engine/schemas/fixture.schema.json"
@@ -27,14 +27,14 @@
       "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
     },
     {
-      "bytes": 1898,
+      "bytes": 2302,
       "path": "engine/ASPECTS.md",
-      "sha256": "c3ffd886e12c4fae4abce8dcec50dd581c77b8c9e9188acd6ba3e804267e6838"
+      "sha256": "d312603a35cb3c63b12e17f7a121e26d44ca462151b220849be81f74f7a5155b"
     },
     {
-      "bytes": 7179,
+      "bytes": 9627,
       "path": "engine/CONTRACT.md",
-      "sha256": "c43b246410e83e0a18dbe692bd969ab2a475a7f2a10ba8f52995b8d14a19e07b"
+      "sha256": "50c3fe5e21c09a765c09ff4a2065b27e10ce19091c1d0bd904fb7d2991812316"
     },
     {
       "bytes": 7334,
@@ -147,9 +147,9 @@
       "sha256": "1a9e1d9742fb3474b5270fd6b8224dc195350b4576091f7a861a92f1365d6037"
     },
     {
-      "bytes": 1527,
+      "bytes": 1548,
       "path": "engine/fixtures/errors-and-invalid-actions/re-raise-at-12-is-illegal.json",
-      "sha256": "dbec452f2e8ff3c193fc323bc099677c3b87cb86c3bceea66d01531e937fd731"
+      "sha256": "a785edc252169290bbfa65ad4f903cd770d3051a9affbe57382779bad9625170"
     },
     {
       "bytes": 1721,
@@ -212,6 +212,11 @@
       "sha256": "119f3c5e45858ae8eeb373476cebcffc99f69104a30c356e654a57532f9f29d3"
     },
     {
+      "bytes": 1456,
+      "path": "engine/fixtures/invalid-states/conflicting-lead-face.json",
+      "sha256": "2039e0c6364b60f8f4f4b842cac7c039294ba3899abf144377fd1d21873572f1"
+    },
+    {
       "bytes": 1140,
       "path": "engine/fixtures/invalid-states/dealer-led-first-round.json",
       "sha256": "4ab10b452a1dea37149154fa3fcb57292303932a2ad5e0c1e8b127d788dc3c32"
@@ -242,6 +247,11 @@
       "sha256": "675b15093fefb2493c30c3b249846b43cc3db02b567b81a638ee910d6357d4ac"
     },
     {
+      "bytes": 1262,
+      "path": "engine/fixtures/invalid-states/last-raiser-at-eleven.json",
+      "sha256": "7a39ab8a1ccdf58624d6836d7bbf9f41811748d68bf327d191afa0c82bb42ef3"
+    },
+    {
       "bytes": 1261,
       "path": "engine/fixtures/invalid-states/live-hand-with-match-already-won.json",
       "sha256": "646d9f8d15651723030c8e9359e33b8d30d31f3959533b4abb9b0e438942163a"
@@ -267,6 +277,21 @@
       "sha256": "c37280c03626c7412d48323784b6659aa07251309c8ddb66ca790bd1ef8655b7"
     },
     {
+      "bytes": 1389,
+      "path": "engine/fixtures/invalid-states/raise-after-own-lead.json",
+      "sha256": "a17f51178bc6ffec4966befff0cafe1cab998a408bc4bb7db05d5ce6507ffec9"
+    },
+    {
+      "bytes": 1367,
+      "path": "engine/fixtures/invalid-states/same-bidder-before-opening-card.json",
+      "sha256": "5198e2c3f0ec292b93204f0f484ffc52ce7a6b961e2078afe92d9b9cf018839f"
+    },
+    {
+      "bytes": 1285,
+      "path": "engine/fixtures/invalid-states/wrong-opening-last-raiser.json",
+      "sha256": "7195f86c30e03f14225597ec254e83081c4c92a61a54dd00708bf94cc3e045cf"
+    },
+    {
       "bytes": 1697,
       "path": "engine/fixtures/raises/accepted-raise-does-not-let-same-player-reraise-immediately.json",
       "sha256": "51536b5b300d9025d715944ae4c8cc366fb93e669ed6892a2ff278205fcf60f6"
@@ -279,7 +304,12 @@
     {
       "bytes": 1845,
       "path": "engine/fixtures/raises/no-raise-after-12.json",
-      "sha256": "bd1343439eb53d02855c394505e99712b7e118bd2a134efe336a9b4bfc0bb0f6"
+      "sha256": "e0bde42dbd5dfc2836da091f7eeabdfbfd60a7a3a21851b83c1af5aacaa9456b"
+    },
+    {
+      "bytes": 1588,
+      "path": "engine/fixtures/raises/opening-counteroffer.json",
+      "sha256": "93354300d1e326d6e56b34e0aa968770507b1987ba6b7a3b7e5c0b33c54f074d"
     },
     {
       "bytes": 1835,
