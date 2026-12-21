@@ -168,14 +168,14 @@ def test_assert_state_fragments_match_public_state_schema(
 ):
     fixture = _load_json(fixture_path)
     for step in fixture.get("steps", []):
-        if step["op"] != "assert_state":
+        if step["op"] not in {"assert_state", "assert_export_round_trip"}:
             continue
         errors = sorted(
             partial_public_state_validator.iter_errors(step["expect"]), key=str
         )
         assert errors == [], "\n".join(
             (
-                f"{fixture_path}: assert_state: "
+                f"{fixture_path}: {step['op']}: "
                 f"{'/'.join(map(str, error.path)) or '<root>'}: {error.message}"
             )
             for error in errors
@@ -204,6 +204,28 @@ def test_complete_assertions_match_full_public_state_schema(
             )
             for error in errors
         )
+
+
+def test_public_last_raiser_is_required_and_nullable(
+    public_state_validator: Draft202012Validator,
+    partial_public_state_validator: Draft202012Validator,
+):
+    fixture = _load_json(
+        FIXTURES_DIR / "score-and-match-flow" / "mao-de-onze-both-players-on-11.json"
+    )
+    state = fixture["steps"][0]["expect"]
+    assert state["last_raised_by"] is None
+    assert public_state_validator.is_valid(state)
+
+    old_view = {key: value for key, value in state.items() if key != "last_raised_by"}
+    assert not public_state_validator.is_valid(old_view)
+    assert partial_public_state_validator.is_valid(old_view)
+
+    for value in (0, 1, None):
+        assert partial_public_state_validator.is_valid({"last_raised_by": value})
+    for value in (2, "0", False):
+        assert not partial_public_state_validator.is_valid({"last_raised_by": value})
+        assert not public_state_validator.is_valid({**state, "last_raised_by": value})
 
 
 @pytest.mark.parametrize("fixture_path", FIXTURE_PATHS, ids=lambda path: path.stem)

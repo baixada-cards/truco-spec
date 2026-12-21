@@ -13,6 +13,7 @@
     "score",
     "completed_rounds",
     "current_round",
+    "last_raised_by",
     "pending_raise",
     "pending_decision"
   ],
@@ -48,6 +49,9 @@
     },
     "current_round": {
       "$ref": "#/$defs/currentRound"
+    },
+    "last_raised_by": {
+      "$ref": "#/$defs/nullablePlayer"
     },
     "pending_raise": {
       "oneOf": [

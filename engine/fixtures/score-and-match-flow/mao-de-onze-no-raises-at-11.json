@@ -128,6 +128,7 @@
           "leader": 0,
           "plays": []
         },
+        "last_raised_by": null,
         "pending_raise": null,
         "pending_decision": null
       }

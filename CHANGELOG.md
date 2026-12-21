@@ -7,6 +7,14 @@ and releases follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Breaking changes
+
+- The 2.0.0 release candidate requires nullable `last_raised_by` on complete
+  public snapshots. It identifies the pending bidder or retained raiser.
+  Consumers that reject unknown fields must update their public schema.
+  Older snapshots lack this information. Query legal actions instead of
+  assuming either player can raise. The game rules and save format are unchanged.
+
 ### Fixed
 
 - Align imported hand histories and exploration and notation examples with

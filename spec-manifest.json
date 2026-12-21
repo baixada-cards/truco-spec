@@ -24,17 +24,17 @@
     {
       "bytes": 11,
       "path": "VERSION",
-      "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
+      "sha256": "cc77be1db99dd04e4023dc951e3acd376304368689712d9bdceca2d5b4b53a1d"
     },
     {
-      "bytes": 2302,
+      "bytes": 2451,
       "path": "engine/ASPECTS.md",
-      "sha256": "d312603a35cb3c63b12e17f7a121e26d44ca462151b220849be81f74f7a5155b"
+      "sha256": "2439dbaafe1764b92f442467667e483c70fe552fb8aab32d1df158bb74419e07"
     },
     {
-      "bytes": 9627,
+      "bytes": 10080,
       "path": "engine/CONTRACT.md",
-      "sha256": "50c3fe5e21c09a765c09ff4a2065b27e10ce19091c1d0bd904fb7d2991812316"
+      "sha256": "d5a269ec8f3d4db12ff68f22565159344515d7d8e42ba32a1aec666f9112934b"
     },
     {
       "bytes": 7334,
@@ -77,9 +77,9 @@
       "sha256": "5a782ef06d2df0749361bd54af5fed2f4d5f4e4097a8a1b3de217399b1a275e5"
     },
     {
-      "bytes": 1221,
+      "bytes": 1398,
       "path": "engine/aspects/raises.md",
-      "sha256": "f8c91fc125def461e93890a0e88d69cb5a539a6c5b18227aec7a7c9b90a521fe"
+      "sha256": "8816d42751f48ff1adf48bb4c3514a775c54b7b20164973ba4ceab647b8c2b35"
     },
     {
       "bytes": 1016,
@@ -297,9 +297,9 @@
       "sha256": "51536b5b300d9025d715944ae4c8cc366fb93e669ed6892a2ff278205fcf60f6"
     },
     {
-      "bytes": 2281,
+      "bytes": 2310,
       "path": "engine/fixtures/raises/accepted-reraise-over-played-card-keeps-response-turn.json",
-      "sha256": "8f25bea576798ef63672f8d4cb944fd1beb0301625e075283989e3b3e1f8b949"
+      "sha256": "9c7761a5420dd212af2a7e92d96a5659649ab369fb046ffd59257958c2b76fc9"
     },
     {
       "bytes": 1845,
@@ -307,19 +307,19 @@
       "sha256": "e0bde42dbd5dfc2836da091f7eeabdfbfd60a7a3a21851b83c1af5aacaa9456b"
     },
     {
-      "bytes": 1588,
+      "bytes": 1740,
       "path": "engine/fixtures/raises/opening-counteroffer.json",
-      "sha256": "93354300d1e326d6e56b34e0aa968770507b1987ba6b7a3b7e5c0b33c54f074d"
+      "sha256": "1a2d269ee7e501b7497293c395a8f13f3e2a6151077cf07cba40d0c3a36a3375"
     },
     {
-      "bytes": 1835,
+      "bytes": 1991,
       "path": "engine/fixtures/raises/opening-raise-accepted.json",
-      "sha256": "1b8b659c0ef782db982fdcb0fa79c9f5f5113504525d07ca4b214ec89d2de512"
+      "sha256": "45acfb73b9722dc70a2f8b3b5c208780ec93625fd663972b23046935dcd3958a"
     },
     {
-      "bytes": 1700,
+      "bytes": 1732,
       "path": "engine/fixtures/raises/opening-raise-declined.json",
-      "sha256": "d9f94ef27e1b1c6e7d8c00e9095baa6f16b58fc657a49cc6fb2e3b220fa2a0b9"
+      "sha256": "731f42ab427d32deda11f26765df655e6025517ff089c75d942e77d944896fd7"
     },
     {
       "bytes": 2408,
@@ -327,14 +327,14 @@
       "sha256": "2e80482d1266b7a915051245f40e3a67aa0af67238a7fe2138728574679b9703"
     },
     {
-      "bytes": 2207,
+      "bytes": 2236,
       "path": "engine/fixtures/raises/pending-reraise-over-played-card-round-trips.json",
-      "sha256": "7edd91bea5ef9cf1cf18ffb8103118a4063ad0a83efeca555691abf23c0aeac9"
+      "sha256": "f57c35eeb91b8e66da2fe3dcc27b999e60d83d5a881ba6bf00d110a6e70d0ed8"
     },
     {
-      "bytes": 1957,
+      "bytes": 2015,
       "path": "engine/fixtures/raises/re-raise-from-3-to-6.json",
-      "sha256": "69aecae35f2f171b4b6b879641f8cfd6b0ef332ff25462bffcef8bb41373f4a4"
+      "sha256": "5440072b1af9db9acd88031a78e16e124d5ea8a3ce90b24a868de8408e7f0bc5"
     },
     {
       "bytes": 2114,
@@ -377,9 +377,9 @@
       "sha256": "3e4a187b4a10c533cfacfcfc1e090326336bce5d572fe9a6c3b01cc333cd3557"
     },
     {
-      "bytes": 2441,
+      "bytes": 2499,
       "path": "engine/fixtures/score-and-match-flow/accepted-raise-split-round-third-trick-round-trips.json",
-      "sha256": "a5d7069a7255dfd76033f1257c588c33bdc31230d672e4660f5cfc21097a58bd"
+      "sha256": "a707cd9f11223c60cf242830151cc900d301c5745d25bfb373bcdafa75123984"
     },
     {
       "bytes": 1911,
@@ -397,29 +397,29 @@
       "sha256": "e16dcc8171e226cfa110ab4de6a58a5f9243e49bdff814446a7b32caace0a9a9"
     },
     {
-      "bytes": 3325,
+      "bytes": 3393,
       "path": "engine/fixtures/score-and-match-flow/mao-de-onze-accept-path-ends-match-at-12.json",
-      "sha256": "abfa45078dad4d71c1aa3ae2637e1e62fb4f096a62a7226db145bf7d82f7b88e"
+      "sha256": "902ff786c8e305c8635d2f29752d959feba970e2cf264a5fce0502b0aba36632"
     },
     {
-      "bytes": 2951,
+      "bytes": 3015,
       "path": "engine/fixtures/score-and-match-flow/mao-de-onze-both-players-on-11-win-awards-3.json",
-      "sha256": "1baeb702fac7a51c6aaa4481b21c9968aa20eba27d5784ec51089d0d691dd941"
+      "sha256": "1685452a4488f0215393477de68e862515197db36162c9d3f1dc29ebcca20823"
     },
     {
-      "bytes": 2429,
+      "bytes": 2461,
       "path": "engine/fixtures/score-and-match-flow/mao-de-onze-both-players-on-11.json",
-      "sha256": "b50a1e9fd66ca5022bfdd668cc6601db605b684b0177420643cc8f5521c37db4"
+      "sha256": "ce494a0cf071d27f2d1f8a0e37297b35ae69a496ba36ce458df46d146ac5e943"
     },
     {
-      "bytes": 2127,
+      "bytes": 2163,
       "path": "engine/fixtures/score-and-match-flow/mao-de-onze-fold-concedes-1.json",
-      "sha256": "f658f92cfa96c96e189f0ceb5320780b68a30060522481f7fb2f88ea29e4488c"
+      "sha256": "3c8124010bd0b0f0603e5f1f2b18bfbe52973b1005b7f7663576cb2be87e8993"
     },
     {
-      "bytes": 2596,
+      "bytes": 2628,
       "path": "engine/fixtures/score-and-match-flow/mao-de-onze-no-raises-at-11.json",
-      "sha256": "0725b18a5503ccde9c7f7c0576d6c0775fad26e144dde4b098a73eb4c9db558c"
+      "sha256": "eae8ee8fbd3b474558c7dfd9dea987be53dbfa86c12f890dba5fdfa23e45ee0e"
     },
     {
       "bytes": 1346,
@@ -467,9 +467,9 @@
       "sha256": "5c28ac86bd32fbcda5b1e8d7aa0009775208fe489a8372cba041a8a4daf13b15"
     },
     {
-      "bytes": 18857,
+      "bytes": 19050,
       "path": "engine/schemas/fixture.schema.json",
-      "sha256": "5a757129c977485e0e35919e2bfefe7bf4482ea41aab2c24b87201b80d7a7ac4"
+      "sha256": "a17a9f84661a87b326c565605b1d23e037f217c3b6bb2cec3e8a92452767a7f8"
     },
     {
       "bytes": 5935,
@@ -482,14 +482,14 @@
       "sha256": "7e9a4f755b4a833e0de7fbe38badfabc7d1a8f7d237346240dae38eaf6247d56"
     },
     {
-      "bytes": 5813,
+      "bytes": 5962,
       "path": "engine/schemas/partial-public-state.schema.json",
-      "sha256": "dd9a6e80bf32409920fbec8e7588e33e1804e1098e5b3e7687637b443b61a8f5"
+      "sha256": "12634b98d9f1b4332fd7ba2846c5ed4711e1784da16af03e10e284249614d69b"
     },
     {
-      "bytes": 5594,
+      "bytes": 5686,
       "path": "engine/schemas/public-state.schema.json",
-      "sha256": "17983650d02c1c6fd0e2ca4c525670fd87d4e27f16ca6b263f097a9192d29a71"
+      "sha256": "7a32973c76b4794996adc40c47d7417f762c4075a2a0cc267e3d9d60fecf9430"
     },
     {
       "bytes": 1992,
@@ -914,5 +914,5 @@
     }
   },
   "source": "https://github.com/baixada-cards/truco-spec",
-  "version": "1.0.0-rc.1"
+  "version": "2.0.0-rc.1"
 }

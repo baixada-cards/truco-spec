@@ -250,6 +250,7 @@ The normalized public state returned by an engine should use this shape:
       }
     ]
   },
+  "last_raised_by": null,
   "pending_raise": null,
   "pending_decision": null
 }
@@ -261,6 +262,12 @@ Normalization rules:
 - `match_winner` is `0`, `1`, or `null`
 - tied completed rounds are represented as `"winner": null`
 - hidden cards in `current_round.plays` expose only `player` and `visibility`
+- `last_raised_by` is always present. While a raise is pending, it is the bidder
+  in `pending_raise.raised_by`. With no pending raise and an accepted
+  `hand_value` of 1, it is `null`, including finished hands after a fold.
+  Otherwise it is the retained most recent raiser, or `null` if no raiser was
+  recorded (such as in a mão de onze hand).
+  A player-specific snapshot that embeds the public state inherits this field.
 - `pending_decision` is either `null` or a normalized decision object
 - internal engine details, caches, derived card strengths, and implementation-specific objects must not appear
 

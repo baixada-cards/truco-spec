@@ -85,7 +85,8 @@
           "0": 1,
           "1": 0
         },
-        "pending_raise": null
+        "pending_raise": null,
+        "last_raised_by": null
       }
     }
   ]
