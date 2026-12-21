@@ -2,7 +2,7 @@
   "fixture_version": "engine-fixture/v1",
   "id": "score-and-match-flow/mao-de-onze-fold-concedes-1",
   "ruleset": "truco-2p-v1",
-  "description": "Folding during a pending mão de onze decision concedes 1 point immediately.",
+  "description": "Folding during a pending m\u00e3o de onze decision concedes 1 point immediately.",
   "initial_state": {
     "dealer": 1,
     "next_player": 0,
@@ -104,6 +104,7 @@
           "leader": 0,
           "plays": []
         },
+        "last_raised_by": null,
         "pending_raise": null,
         "pending_decision": null
       }

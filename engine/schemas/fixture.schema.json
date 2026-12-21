@@ -720,6 +720,17 @@
             }
           }
         },
+        "last_raised_by": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            null
+          ]
+        },
         "pending_raise": {
           "type": [
             "object",

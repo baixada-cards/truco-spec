@@ -45,6 +45,8 @@ These are the main rule areas that should eventually have dedicated coverage.
 ## Raises
 
 - initial raise from 1 to 3
+- public last raiser tracks pending and accepted bids and survives export and reload
+- public last raiser is null with no pending raise at stake one
 - accept raise
 - decline raise
 - re-raise ladder 3 to 6 to 9 to 12

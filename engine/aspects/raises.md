@@ -20,3 +20,6 @@ Capture the full raise ladder and the legal and illegal responses to a pending r
 - When a raise is pending, only the legal responses to that raise should be available.
 - Mirror the raise, accept, decline, and re-raise flow from both players' perspectives.
 - An unanswered raise should not coexist with ordinary card-play actions.
+- Public raise ownership follows the pending bidder, persists after acceptance
+  and through export and reload, and is null if the hand is at stake one with
+  no pending raise.

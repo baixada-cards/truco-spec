@@ -73,7 +73,8 @@
         "current_round": {
           "leader": 0,
           "plays": []
-        }
+        },
+        "last_raised_by": 0
       }
     },
     {
@@ -120,7 +121,8 @@
           "leader": 1,
           "plays": []
         },
-        "pending_raise": null
+        "pending_raise": null,
+        "last_raised_by": 0
       }
     }
   ]

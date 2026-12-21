@@ -60,6 +60,12 @@
   },
   "steps": [
     {
+      "op": "assert_state",
+      "expect": {
+        "last_raised_by": null
+      }
+    },
+    {
       "op": "apply_action",
       "player": 0,
       "action": {
@@ -76,7 +82,8 @@
           "raised_by": 0,
           "to": 3,
           "previous_value": 1
-        }
+        },
+        "last_raised_by": 0
       }
     },
     {
@@ -92,7 +99,8 @@
         "next_player": 0,
         "hand_value": 3,
         "pending_raise": null,
-        "completed_rounds": []
+        "completed_rounds": [],
+        "last_raised_by": 0
       }
     }
   ]
